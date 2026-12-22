@@ -1,0 +1,9 @@
+services:
+  db:
+    image: postgres:16
+    environment: { POSTGRES_USER: gasa, POSTGRES_PASSWORD: gasa, POSTGRES_DB: gasa }
+    ports: ["5432:5432"]
+    volumes: ["./database:/docker-entrypoint-initdb.d"]
+  mail:
+    image: axllent/mailpit
+    ports: ["1025:1025", "8025:8025"]
