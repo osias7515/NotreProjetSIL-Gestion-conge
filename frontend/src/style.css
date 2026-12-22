@@ -7,7 +7,7 @@ main { max-width:46rem; margin:auto; padding:1rem; }
 .connexion { max-width:22rem; margin-top:12vh; }
 section { background:#fff; padding:1.25rem; margin-bottom:1rem; border-top:3px solid var(--encre); }
 label { display:grid; margin-bottom:.8rem; }
-input, button { font:inherit; padding:.5rem .7rem; }
+input, select, button { font:inherit; padding:.5rem .7rem; }
 button { background:var(--encre); color:#fff; border:0; cursor:pointer; }
 button:focus-visible, input:focus-visible { outline:3px solid var(--ambre); }
 button.danger { background:var(--rouge); }

@@ -50,6 +50,6 @@ export function useDonnees(path) {
   const [donnees, setDonnees] = useState(null);
   const [erreur, setErreur] = useState('');
   const charger = () => api(path).then(setDonnees).catch((e) => setErreur(e.message));
-  useEffect(() => { charger(); }, []);
+  useEffect(() => { charger(); }, [path]);
   return [donnees, charger, erreur];
 }
