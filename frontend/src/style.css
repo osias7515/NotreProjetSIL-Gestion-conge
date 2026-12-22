@@ -1,0 +1,22 @@
+:root { --encre:#17324d; --fond:#eef2f5; --vert:#1f7a5a; --ambre:#c98a12; --rouge:#a8324a; }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--fond); color:var(--encre); font:16px/1.5 'Trebuchet MS', Verdana, sans-serif; }
+header { display:flex; gap:1rem; align-items:center; flex-wrap:wrap; padding:.8rem 1rem; background:var(--encre); color:#fff; }
+header strong { margin-right:auto; }
+main { max-width:46rem; margin:auto; padding:1rem; }
+.connexion { max-width:22rem; margin-top:12vh; }
+section { background:#fff; padding:1.25rem; margin-bottom:1rem; border-top:3px solid var(--encre); }
+label { display:grid; margin-bottom:.8rem; }
+input, select, button { font:inherit; padding:.5rem .7rem; }
+button { background:var(--encre); color:#fff; border:0; cursor:pointer; }
+button:focus-visible, input:focus-visible { outline:3px solid var(--ambre); }
+button.danger { background:var(--rouge); }
+.ligne { display:flex; gap:1rem; flex-wrap:wrap; align-items:end; }
+.ligne button { margin-bottom:.8rem; }
+.jours { display:flex; flex-wrap:wrap; gap:3px; }
+.jours i { width:1rem; height:1.6rem; border:1px solid var(--encre); }
+.jours i.ACCEPTEE { background:var(--vert); }
+.jours i.EN_ATTENTE { background:var(--ambre); }
+ul { list-style:none; padding:0; }
+li { display:flex; justify-content:space-between; gap:1rem; flex-wrap:wrap; padding:.7rem 0; border-bottom:1px solid #ccd6de; }
+b.ACCEPTEE { color:var(--vert); } b.REJETEE { color:var(--rouge); } b.EN_ATTENTE { color:#8a5d00; }
